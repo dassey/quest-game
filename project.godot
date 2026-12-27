@@ -22,7 +22,6 @@ config/icon="res://icon.png"
 [autoload]
 
 XRToolsUserSettings="*res://addons/godot-xr-tools/user_settings/user_settings.gd"
-GameState="*res://game/game_state.tscn"
 XRToolsRumbleManager="*res://addons/godot-xr-tools/rumble/rumble_manager.gd"
 
 [editor_plugins]
@@ -43,9 +42,9 @@ common/drop_mouse_on_gui_input_disabled=true
 
 [layer_names]
 
-3d_physics/layer_1="Static World"
-3d_physics/layer_2="Dynamic World"
-3d_physics/layer_3="Pickable Objects"
+3d_physics/layer_1="World"
+3d_physics/layer_2="Gorillas"
+3d_physics/layer_3="Player"
 3d_physics/layer_4="Wall Walking"
 3d_physics/layer_5="Grappling Target"
 3d_physics/layer_17="Held Objects"
@@ -58,11 +57,15 @@ common/drop_mouse_on_gui_input_disabled=true
 
 [physics]
 
+common/physics_ticks_per_second=90
+common/max_physics_steps_per_frame=4
 3d/physics_engine="GodotPhysics3D"
 3d/solver/contact_max_allowed_penetration=0.001
 
 [rendering]
 
+anti_aliasing/quality/msaa_3d=2
+textures/default_filters/anisotropic_filtering_level=2
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true

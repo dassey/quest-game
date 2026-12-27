@@ -1,6 +1,6 @@
 # Quest Game
 
-A VR game for Meta Quest 3, running on the headset itself with no PC. Early setup: it currently contains the starter demo.
+A VR game for Meta Quest 3, running on the headset itself with no PC. You are a monster hunting gorillas in a creepy lab. Early version: the robot, arm-swing movement, and gorillas you can catch, throw and smack. See [GAME_PLAN.md](GAME_PLAN.md).
 
 - Engine: Godot 4.8
 - Starting point: [Godot XR Template](https://github.com/GodotVR/godot-xr-template)

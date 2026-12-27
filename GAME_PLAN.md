@@ -31,6 +31,7 @@ Creepy lab first. Then jungle, city, volcano, space station.
 
 ## Players
 Menu choice of single player or multiplayer. Up to 3 players, all monsters on one team, and no two the same monster.
+A computer in the lab is where you join friends: one player gets a code, the others type it in on the computer.
 
 ## Look
 Scary and detailed, one style. Gorillas do funny things when caught.
@@ -47,5 +48,5 @@ No blood. Melted cheese splats out instead, sticks to walls and hands, and drips
 1. Creepy lab, robot, arm-swing movement, fist gorillas, catch and throw. Test on the headset until moving feels good.
 2. Smack, eat, lock up and helper. Throwers and weapon gorillas. Points and saving.
 3. Slime beast and werewolf, then the unlockable monsters and the boss.
-4. Multiplayer for 3.
+4. Multiplayer for 3, with join codes on the lab computer (the computer itself is placed in step 1).
 5. The other four places.
